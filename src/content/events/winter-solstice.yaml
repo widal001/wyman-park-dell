@@ -10,3 +10,10 @@ description: >-
 image:
   src: /media/pictures/Events_Winter-Solstice.jpg
   alt: "Fire pit at the Winter Solstice "
+sponsorTiers:
+  - tier: Event Sponsor
+    partners:
+      - name: Gertrude's Chesapeake Kitchen
+        url: https://www.gertrudesbaltimore.com/
+        logo:
+          src: /media/circle-crab.webp
